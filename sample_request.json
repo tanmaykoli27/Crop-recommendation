@@ -1,0 +1,13 @@
+{
+  "state": "Maharashtra",
+  "district": "Pune",
+  "soil_type": "Loam",
+  "rainfall_mm": 180.0,
+  "avg_temp_c": 28.0,
+  "avg_humidity": 70.0,
+  "ph": 6.8,
+  "nitrogen": 90.0,
+  "phosphorus": 40.0,
+  "potassium": 40.0,
+  "month": 9
+}

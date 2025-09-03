@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic>=2
+pandas
+numpy
+scikit-learn
+xgboost
+shap
+joblib
+cachetools
+requests
+python-dotenv
